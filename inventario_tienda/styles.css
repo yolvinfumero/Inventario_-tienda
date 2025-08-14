@@ -1,0 +1,254 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.logo {
+    max-width: 150px;
+    height: auto;
+    border-radius: 5px;
+}
+
+.header-controls {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.store-selector-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+select {
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+    cursor: pointer;
+}
+
+h1, h2 {
+    color: #4a4a4a;
+    border-bottom: 2px solid #5a67d8;
+    padding-bottom: 5px;
+}
+
+/* Estilos de la tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+th {
+    background-color: #5a67d8;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Estilos de los formularios y botones */
+.form-section, .filter-section {
+    margin-bottom: 30px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+
+input, .btn {
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    flex: 1;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #fff;
+    transition: background-color 0.3s;
+}
+
+.btn-add {
+    background-color: #4CAF50;
+}
+.btn-add:hover {
+    background-color: #45a049;
+}
+
+.btn-delete {
+    background-color: #f44336;
+}
+.btn-delete:hover {
+    background-color: #d32f2f;
+}
+
+.btn-update-stock {
+    background-color: #2196F3;
+    padding: 5px 10px;
+}
+.btn-update-stock:hover {
+    background-color: #1e88e5;
+}
+
+.btn-filter {
+    background-color: #ff9800;
+}
+.btn-filter:hover {
+    background-color: #fb8c00;
+}
+
+.btn-logout {
+    background-color: #f44336;
+    padding: 10px 20px;
+}
+
+.btn-logout:hover {
+    background-color: #d32f2f;
+}
+
+/* Paginación */
+.pagination-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.btn-nav {
+    background-color: #5a67d8;
+}
+.btn-nav:hover {
+    background-color: #434e9e;
+}
+
+.transactions-log {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+}
+
+/* Estilos para el nuevo buscador */
+.search-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#product-search {
+    flex-grow: 1;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.btn-search {
+    background-color: #5a67d8;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-search:hover {
+    background-color: #434e9e;
+}
+
+/* Estilos para el login */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-form {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.login-form h2 {
+    text-align: center;
+    border-bottom: none;
+    font-size: 24px;
+}
+
+.login-form input {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.btn-login {
+    width: 100%;
+    background-color: #5a67d8;
+}
+
+.btn-login:hover {
+    background-color: #434e9e;
+}
+
+.login-message {
+    text-align: center;
+    color: red;
+}
+
+/* Clase para ocultar elementos */
+.hidden {
+    display: none;
+}
